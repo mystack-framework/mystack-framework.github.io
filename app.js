@@ -213,7 +213,7 @@
     { file: 'terminal', lines: [
       ['dim', '# one command proves the framework'],
       ['green', '$ php mystack smoke'],
-      ['', '  64 checks passed'],
+      ['', '  74 checks passed'],
       ['', '  0 failed, 0 warnings'],
       ['pink', '  * MyStack Full Smoke Test'],
     ] },
@@ -469,7 +469,7 @@
       'PHJS HTML-only declarative application layer', 'PHJS declarative enterprise keymap layer', 'PHJS secure courier UI helper', 'PHJS persistent toast reliability layer',
       'PHJS CSS-ready navigation and hover prefetch', 'PHJS secure OAuth / 2FA / hosted-payment bridge', 'PHJS device/network identity bridge', 'PHJS UTF-8 and Bengali text integrity',
       'PHJS premium UI systems - 18 modules', 'Service Worker synchronized build', 'Cache directory: css', 'Cache directory: js', 'Cache directory: php',
-      'Framework canonical folder map - 22/22', 'MyStack secure main-branch updater', 'Framework documentation integrity', 'Extensible console kernel registry - 84 commands',
+      'Framework canonical folder map - 22/22', 'MyStack secure main-branch updater', 'Framework documentation integrity', 'Extensible console kernel registry - 93 commands',
       'Queue stale reservation reclaim', 'CLI hardening contract', 'Documentation structure contract (BN/EN)', 'PHVD validation rule round-trip',
       'PHTM timezone and formatting helpers', 'Queue, scheduler and migration safety contract', 'Cross-platform CLI launcher and adaptive TUI',
       'Project intelligence graph', 'Route/class collision reasoning',
@@ -477,7 +477,7 @@
     const run = () => {
       smokeBox.innerHTML = '';
       if (reduced) {
-        smokeBox.innerHTML = checks.map((c) => `<div><span class="pass">[PASS]</span> <span class="name">${c}</span></div>`).join('') + '<div class="done">64 PASSED / 0 FAILED / 0 WARNINGS</div>';
+        smokeBox.innerHTML = checks.map((c) => `<div><span class="pass">[PASS]</span> <span class="name">${c}</span></div>`).join('') + '<div class="done">74 PASSED / 0 FAILED / 0 WARNINGS</div>';
         return;
       }
       let i = 0;
@@ -485,7 +485,7 @@
         if (i >= checks.length) {
           const done = document.createElement('div');
           done.className = 'done';
-          done.textContent = '64 PASSED / 0 FAILED / 0 WARNINGS';
+          done.textContent = '74 PASSED / 0 FAILED / 0 WARNINGS';
           smokeBox.appendChild(done);
           smokeBox.scrollTop = smokeBox.scrollHeight;
           return;
